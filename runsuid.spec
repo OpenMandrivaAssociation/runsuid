@@ -1,7 +1,7 @@
 Summary:	Runs scripts with different group/user id
 Name:		runsuid
 Version:	1.5
-Release:	8
+Release:	9
 License:	GPL
 Group:		System/Base
 Url:		https://www.ftp.uni-erlangen.de/~runsuid/
